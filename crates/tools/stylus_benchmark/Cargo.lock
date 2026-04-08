@@ -294,6 +294,7 @@ dependencies = [
  "brotli",
  "rand",
  "rand_pcg",
+ "tiny-keccak",
  "wasmer",
 ]
 
@@ -992,6 +993,7 @@ dependencies = [
  "sha3",
  "stylus",
  "thiserror",
+ "validation",
  "wasmer",
  "wasmer-compiler-cranelift",
 ]
@@ -1007,9 +1009,9 @@ dependencies = [
 
 [[package]]
 name = "keccak"
-version = "0.1.5"
+version = "0.1.6"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ecc2af9a1119c51f12a14607e783cb977bde58bc069ff0c3da1095e635d70654"
+checksum = "cb26cec98cce3a3d96cbb7bced3c4b16e3d13f27ec56dbd62cbc8f39cfb9d653"
 dependencies = [
  "cpufeatures",
 ]
@@ -1394,6 +1396,7 @@ dependencies = [
  "smallvec",
  "static_assertions",
  "structopt",
+ "validation",
  "wasmer",
  "wasmer-compiler-singlepass",
  "wasmer-types",
@@ -2102,6 +2105,17 @@ name = "uuid"
 version = "1.11.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "f8c5f0a0af699448548ad1a2fbf920fb4bee257eae39953ba95cb84891a0446a"
+
+[[package]]
+name = "validation"
+version = "0.1.0"
+dependencies = [
+ "arbutil",
+ "brotli",
+ "serde",
+ "serde_json",
+ "serde_with",
+]
 
 [[package]]
 name = "vec_map"
